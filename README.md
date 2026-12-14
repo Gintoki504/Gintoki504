@@ -1,4 +1,4 @@
-![GINTOKI504: Projects, code, and field notes. Dark anime illustration of Ryo Yamada playing bass in a rehearsal studio.](./profile-banner.png)
+![GINTOKI504: Projects, code, and field notes. Dark anime illustration of Ryo Yamada playing bass in a rehearsal studio.](./ryo-night-banner.png)
 
 <p align="center">
   <a href="https://portfolio-classic-2026.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
