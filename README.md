@@ -30,11 +30,11 @@ I troubleshoot browser-based lab issues in Zendesk and check converted documents
 
 ## Tech stack
 
-![Tech stack: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./stack-strip.png)
+![Tech stack: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./tech-stack-hd.svg)
 
 ## Public code signal
 
-[![Monthly public-repository commit snapshot: nine in November 2024, two in June 2026, and four in December 2026 as of this snapshot.](./pulsar-signal.png)](https://github.com/Gintoki504#user-activity-overview)
+[![2026 public commit ridgelines. The observed snapshot shows two commits in June and five in December, with December highlighted in amber.](./pulsar-ridge-2026.png)](https://github.com/Gintoki504#user-activity-overview)
 
 [Live GitHub activity ↗](https://github.com/Gintoki504#user-activity-overview)
 
