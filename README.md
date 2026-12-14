@@ -1,23 +1,43 @@
-![Cobalt-blue print-style banner showing a moon in orbit and the title Gerald Monterey: Projects and Field Notes](./profile-banner.png)
+![GINTOKI504: Projects, code, and field notes. Dark anime illustration of Ryo Yamada playing bass in a rehearsal studio.](./profile-banner.png)
 
-I’m Gerald, a computer science graduate from Bataan. I build websites and tools for work I know firsthand: troubleshooting, checking documents, and running music rehearsals.
+<p align="center">
+  <a href="https://portfolio-classic-2026.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Gintoki504?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://github.com/btherock504-sys">Other GitHub</a>
+</p>
 
-**[Explore my portfolio →](https://portfolio-classic-2026.vercel.app/)** · [My other GitHub profile](https://github.com/btherock504-sys)
+## About me
 
-## Selected work
+```js
+const profile = {
+  handle: "GINTOKI504",
+  background: "Computer Science",
+  focus: ["Web projects", "IT support", "Document QA"],
+  building: "Psalm Craft"
+};
+```
+
+I troubleshoot browser-based lab issues in Zendesk and check converted documents against the source. Outside work, I build websites and tools for music rehearsals.
+
+## Featured projects
 
 | Project | What it does |
 | --- | --- |
-| **Psalm Craft** | An offline rehearsal hub for church musicians to find sheet music, build lineups, and rehearse with synchronized playback over a local network. |
-| [**Yogee Store**](https://yogee-store-demo.vercel.app/) | An interactive menu and basket demo. |
-| [**JAGfam**](https://jagfam-demo.vercel.app/) | A browsable catalog for musical instruments and accessories. |
+| **Psalm Craft** | Offline church rehearsal hub for sheet music, service lineups, and synchronized playback over a local network. |
+| [**Yogee Store**](https://yogee-store-demo.vercel.app/) | Interactive menu and basket demo. |
+| [**JAGfam**](https://jagfam-demo.vercel.app/) | Browsable catalog of instruments and accessories. |
+| [**John & Shirlyn**](https://john-and-shirlyn-demo.vercel.app/) | Wedding site with a demo RSVP flow that does not send or save responses. |
 
-## Code on this account
+## Tech stack
+
+**Web:** `HTML` · `CSS` · `JavaScript`  
+**Programming:** `Python` · `Java`  
+**Tools:** `Git` · `GitHub` · `Vercel` · `Zendesk`
+
+## From my repositories
 
 - [Roots of a Polynomial](https://github.com/Gintoki504/Roots-of-Polynomial-calculator)
-- [Matrix Calculator](https://github.com/Gintoki504/Matrix-Calculator-BlueJ)
+- [Matrix Calculator in Java](https://github.com/Gintoki504/Matrix-Calculator-BlueJ)
 - [PC Shutdown Timer](https://github.com/Gintoki504/pc-shutdown-timer)
 
-## Day-to-day
-
-I support learners in browser-based IT labs and use Zendesk to document issues and hand them off when needed. In document QA, I check converted content against the source for formatting, missing details, and reading order.
+<sub>Banner: original Ryo Yamada fan art inspired by <em>Bocchi the Rock!</em></sub>
