@@ -30,9 +30,13 @@ I troubleshoot browser-based lab issues in Zendesk and check converted documents
 
 ## Tech stack
 
-**Web:** `HTML` · `CSS` · `JavaScript`  
-**Programming:** `Python` · `Java`  
-**Tools:** `Git` · `GitHub` · `Vercel` · `Zendesk`
+![Tech stack icons: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./tech-stack.png)
+
+## GitHub analytics
+
+[![Public snapshot, December 14, 2026: 8 repositories, including 5 code projects. By primary language: Python 2, Java 2, Batchfile 1.](./repo-analytics.png)](https://github.com/Gintoki504?tab=repositories)
+
+[Browse public repos](https://github.com/Gintoki504?tab=repositories) · [See live GitHub activity](https://github.com/Gintoki504#user-activity-overview)
 
 ## From my repositories
 
