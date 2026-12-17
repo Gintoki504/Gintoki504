@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Install Fira Code and FontTools
         run: |
           sudo apt-get update -qq
@@ -28,4 +31,5 @@ jobs:
           git add -- water-stats.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh AI water telemetry card'
+          git pull --rebase origin main
           git push origin HEAD:main
