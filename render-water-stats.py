@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 import json
+import os
 from pathlib import Path
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -71,6 +72,9 @@ def public_api(path):
         'Accept': 'application/vnd.github+json',
         'User-Agent': 'gintoki504-public-profile-dashboard',
     })
+    token = os.environ.get('GH_PUBLIC_API_TOKEN')
+    if token:
+        request.add_unredirected_header('Authorization', 'Bearer ' + token)
     with urlopen(request, timeout=15) as response:
         return json.load(response), 'rel="next"' in response.headers.get('Link', '')
 
