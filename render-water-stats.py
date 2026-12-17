@@ -125,11 +125,11 @@ def render(tokens, repos, buckets, capped, now):
 <title id="title">AI Water Telemetry and GitHub Analytics</title>
 <desc id="desc">{sum(buckets)} observed public pushes in the past 28 days and {repos} public repositories. Token baseline is manual; the water scenario is illustrative, not measured use.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101217"/><stop offset="1" stop-color="#07080b"/></linearGradient><linearGradient id="area" x2="0" y2="1"><stop stop-color="#83d9e8" stop-opacity=".25"/><stop offset="1" stop-color="#83d9e8" stop-opacity="0"/></linearGradient></defs>
-<rect x="1" y="1" width="798" height="492" rx="25" fill="url(#bg)" stroke="#28303a"/>
+<rect x="1" y="1" width="798" height="492" fill="url(#bg)" stroke="#28303a"/>
 <g font-family="Fira Code, monospace">
 <circle cx="40" cy="46" r="5" fill="#83d9e8"/><text x="55" y="52" fill="#edf2f7" font-size="26" font-weight="740">AI Water Telemetry</text>
 <text x="760" y="49" text-anchor="end" fill="#a6b1bf" font-size="14">@GINTOKI504</text>
-<g fill="#101217" stroke="#28303a"><rect x="30" y="75" width="236" height="110" rx="16"/><rect x="282" y="75" width="236" height="110" rx="16"/><rect x="534" y="75" width="236" height="110" rx="16"/><rect x="30" y="200" width="740" height="175" rx="16"/></g>
+<g fill="#101217" stroke="#28303a"><rect x="30" y="75" width="236" height="110"/><rect x="282" y="75" width="236" height="110"/><rect x="534" y="75" width="236" height="110"/><rect x="30" y="200" width="740" height="175"/></g>
 <g fill="#a6b1bf" font-size="16"><text x="49" y="104">Token baseline</text><text x="301" y="104">Water scenario</text><text x="553" y="104">Public repositories</text></g>
 <g font-size="30" fill="#edf2f7" font-weight="740"><text x="49" y="141">{tokens:,}</text><text x="301" y="141">{liters:,.2f} L</text><text x="553" y="141">{repos:,}</text></g>
 <g font-size="14"><text x="49" y="165" fill="#a6b1bf">Manual · unverified</text><text x="301" y="165" fill="#f2d39a">Not measured</text><text x="553" y="165" fill="#83d9e8">GitHub public API</text></g>
