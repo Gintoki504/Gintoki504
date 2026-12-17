@@ -53,6 +53,10 @@ I troubleshoot browser-based lab issues in Zendesk and check converted documents
 
 [Google benchmark methodology](https://arxiv.org/abs/2508.15734) · [Manual token baseline](./tokens.json)
 
-The card divides the entered token count by an assumed 1,000 tokens per prompt, then applies Google’s May 2025 median for Gemini Apps text prompts (0.26 mL per prompt). This is a what-if scenario, not a measurement of my usage or a universal conversion. Update `tokens.json` to refresh the card; no usage data is collected automatically.
+| Signal | How it’s tracked |
+| :--- | :--- |
+| **AI tokens · Manual** | Edit [tokens.json](./tokens.json) to refresh the card. Browser usage is not collected. |
+| **Water · What-if** | Entered tokens ÷ 1,000 assumed tokens per prompt × 0.26 mL per prompt. Benchmark: Gemini Apps median text prompt, May 2025. Not measured usage or a universal rate. |
+| **GitHub · Nightly** | Public pushes, not commits, over 28 Manila calendar days. Refreshes around midnight Manila time; excludes this repo and bots. |
 
-GitHub metrics refresh nightly (midnight Manila time) from the public REST API. The chart counts public push events by Manila date over 28 days, not individual commits; it excludes this profile repository and bot actors. The public-event feed is limited to 300 recent events and may lag. If the limit is reached inside the period, the total is a lower bound. Failed checks retain the last published snapshot. The check date applies only to GitHub data; the token baseline is still manual.
+<sub>GitHub’s feed can lag and is capped at 300 events. If that cap cuts into the 28-day window, the push count is a minimum. If a check fails, the last good snapshot stays up. The check date applies only to GitHub.</sub>
