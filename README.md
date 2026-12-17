@@ -39,6 +39,11 @@ A church rehearsal hub that runs on a local network, without an internet connect
 
 ![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](https://raw.githubusercontent.com/Gintoki504/Gintoki504/refs/heads/main/water-stats.svg)
 
+**Tokens entered manually · Water estimate only · Public GitHub pushes refresh nightly**
+
+<details>
+<summary>How it’s calculated</summary>
+
 [Google benchmark methodology](https://arxiv.org/abs/2508.15734) · [Manual token baseline](./tokens.json)
 
 | Signal | How it’s tracked |
@@ -48,3 +53,5 @@ A church rehearsal hub that runs on a local network, without an internet connect
 | **GitHub · Nightly** | Public pushes, not commits, over 28 Manila calendar days. Refreshes around midnight Manila time; excludes this repo and bots. |
 
 <sub>GitHub’s feed can lag and is capped at 300 events. If that cap cuts into the 28-day window, the push count is a minimum. If a check fails, the last good snapshot stays up. The check date applies only to GitHub.</sub>
+
+</details>
