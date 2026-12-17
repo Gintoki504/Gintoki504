@@ -1,4 +1,4 @@
-![GINTOKI504 / HUMANARSONIST. An original cobalt engraving of a classical bust surrounded by circuit traces on a cosmic black background.](./cobalt-engraving.svg)
+<img width="1729" height="576" alt="GINTOKI504 / HUMANARSONIST.MD. A monochrome Workbench banner with a dithered classical figure." src="https://github.com/user-attachments/assets/acf5b1f7-c92b-4d38-8184-343fbbcff5de" />
 
 [**Portfolio**](https://portfolio-classic-2026.vercel.app/) · [**Repositories**](https://github.com/Gintoki504?tab=repositories) · [**Other GitHub**](https://github.com/btherock504-sys)
 
