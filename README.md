@@ -37,6 +37,8 @@ A church rehearsal hub that runs on a local network, without an internet connect
 
 ## AI Water Telemetry
 
+<img src="./water-telemetry-github.png" width="100" height="100" alt="Monochrome marble bust with water ripples">
+
 ![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](https://raw.githubusercontent.com/Gintoki504/Gintoki504/refs/heads/main/water-stats.svg)
 
 **Tokens entered manually · Water estimate only · Public GitHub pushes refresh nightly**
@@ -51,7 +53,3 @@ A church rehearsal hub that runs on a local network, without an internet connect
 | **AI tokens · Manual** | Edit [tokens.json](./tokens.json) to refresh the card. Browser usage is not collected. |
 | **Water · What-if** | Entered tokens ÷ 1,000 assumed tokens per prompt × 0.26 mL per prompt. Benchmark: Gemini Apps median text prompt, May 2025. Not measured usage or a universal rate. |
 | **GitHub · Nightly** | Public pushes, not commits, over 28 Manila calendar days. Refreshes around midnight Manila time; excludes this repo and bots. |
-
-<sub>GitHub’s feed can lag and is capped at 300 events. If that cap cuts into the 28-day window, the push count is a minimum. If a check fails, the last good snapshot stays up. The check date applies only to GitHub.</sub>
-
-</details>
