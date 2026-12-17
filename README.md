@@ -14,14 +14,14 @@ Outside work, I build small web tools and an offline rehearsal system.
 
 ### Psalm Craft
 
-A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [Try the music-stand demo](https://psalm-craft-preview.vercel.app/).
+A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [GitHub repo](https://github.com/Gintoki504/psalm-craft) (private).
 
-- [**Prism Image Studio**](https://prism-image-lab.vercel.app/) — browser-based image workspace.
-- [**Chào Vietnamese**](https://chao-vietnamese.vercel.app/) — a site for practicing beginner Vietnamese.
-- [**Pocket Toss**](https://gintoki504.github.io/pocket-toss/) — an offline yes-or-no coin flip.
-- [**Yogee Store**](https://yogee-store-demo.vercel.app/) — interactive menu and basket demo.
-- [**JAGfam**](https://jagfam-demo.vercel.app/) — browsable catalog of instruments and accessories.
-- [**John & Shirlyn**](https://john-and-shirlyn-demo.vercel.app/) — wedding site with a demo RSVP that doesn’t send or save responses.
+- [**Prism Image Studio**](https://github.com/Gintoki504/prism-image-lab) (private) — browser-based image workspace.
+- [**Chào Vietnamese**](https://github.com/Gintoki504/chao-vietnamese) (private) — a site for practicing beginner Vietnamese.
+- [**Pocket Toss**](https://github.com/Gintoki504/pocket-toss) — an offline yes-or-no coin flip.
+- [**Yogee Store**](https://github.com/Gintoki504/Yogee.ph) (private) — interactive menu and basket demo.
+- **JAGfam** — browsable catalog of instruments and accessories.
+- **John & Shirlyn** — wedding site with a demo RSVP that doesn’t send or save responses.
 
 ## 03 / Tools
 
