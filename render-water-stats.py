@@ -128,7 +128,7 @@ def render(tokens, repos, buckets, capped, now):
 <g fill="#101217" stroke="#28303a"><rect x="30" y="75" width="236" height="110" rx="16"/><rect x="282" y="75" width="236" height="110" rx="16"/><rect x="534" y="75" width="236" height="110" rx="16"/><rect x="30" y="200" width="740" height="175" rx="16"/></g>
 <g fill="#a6b1bf" font-size="16"><text x="49" y="104">Token baseline</text><text x="301" y="104">Water scenario</text><text x="553" y="104">Public repositories</text></g>
 <g font-size="30" fill="#edf2f7" font-weight="740"><text x="49" y="141">{tokens:,}</text><text x="301" y="141">{liters:,.2f} L</text><text x="553" y="141">{repos:,}</text></g>
-<g font-size="14"><text x="49" y="165" fill="#a6b1bf">Manual · unverified</text><text x="301" y="165" fill="#f2d39a">Illustrative · not measured</text><text x="553" y="165" fill="#83d9e8">GitHub public API</text></g>
+<g font-size="14"><text x="49" y="165" fill="#a6b1bf">Manual · unverified</text><text x="301" y="165" fill="#f2d39a">Not measured</text><text x="553" y="165" fill="#83d9e8">GitHub public API</text></g>
 <text x="49" y="231" fill="#edf2f7" font-size="18" font-weight="660">Public pushes · 28 days</text><text x="748" y="232" text-anchor="end" fill="#f2d39a" font-size="23" font-weight="740">{count_label}</text>
 <path d="M60 264H736M60 293H736M60 322H736" stroke="#28303a" stroke-width="1"/>
 <polygon points="{area}" fill="url(#area)"/><polyline points="{spark}" fill="none" stroke="#83d9e8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="{end_x:.1f}" cy="{end_y:.1f}" r="4" fill="#f2d39a"/>
