@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+<title id="title">GINTOKI504 — The Workbench</title><desc id="desc">An electric cobalt engraving of a classical bust with circuit traces. Projects, systems and field notes by GINTOKI504.</desc>
+<defs>
+ <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#a5b6ff" opacity=".18"/><circle cx="4" cy="5" r=".46" fill="#a5b6ff" opacity=".1"/></pattern>
+ <pattern id="hatch" width="5" height="5" patternTransform="rotate(41)" patternUnits="userSpaceOnUse"><path d="M0 0V5" stroke="#809cff" stroke-width="1" opacity=".58"/></pattern>
+ <pattern id="etch" width="6" height="6" patternTransform="rotate(-37)" patternUnits="userSpaceOnUse"><path d="M0 0V6" stroke="#060811" stroke-width="1.1" opacity=".5"/></pattern>
+ <linearGradient id="stone" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#cedbff"/><stop offset=".45" stop-color="#6f8eff"/><stop offset="1" stop-color="#243572"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#222f88"/><stop offset="1" stop-color="#080a14"/></radialGradient>
+</defs>
+<path fill="#080a10" d="M0 0h1200v400H0z"/><path fill="url(#light)" d="M625 1h574v398H625z"/><path fill="url(#grain)" d="M1 1h1198v398H1z"/>
+<g fill="none" stroke="#5369db" stroke-width="1">
+ <path opacity=".35" d="M625 0v400M649 50h550M649 350h550M681 0v400M1137 0v400"/>
+ <circle cx="915" cy="200" r="173" opacity=".48"/><circle cx="915" cy="200" r="155" opacity=".3" stroke-dasharray="3 5"/><circle cx="915" cy="200" r="126" opacity=".34"/>
+ <path opacity=".6" d="M745 200h345M915 27v346M697 112h75l22 22m-95 157h69l25-25m250-148 43-43h84m-111 194 34 34h90M706 344h113m219 0h74"/>
+ <path d="M13 45V13h34m1106 0h34v32M13 355v32h34m1106 0h34v-32" stroke="#94a7ff" opacity=".8"/>
+ <path d="M32 32h1136v336H32z" opacity=".35"/>
+</g>
+<path d="M706 112h4m-2-2v4m462-39h4m-2-2v4m-5 224h4m-2-2v4" stroke="#abbaff"/>
+<g transform="translate(84 -4)">
+ <!-- Block-in silhouette, with face planes and inset engraving. -->
+ <path fill="#0b0f2c" stroke="#283caa" stroke-width="5" d="M704 333l16-32 34-14 44-13 17-25 4-32-18-23-9-35-18-18 1-41 20-29 35-20 38-5 37 15 19 30-3 25 15 19-3 43-13 39-16 19 11 28 35 18 43 14 28 32-7 16H704z"/>
+ <path fill="url(#stone)" stroke="#d2ddff" stroke-width="1.5" d="M721 326l15-20 57-18 36-29 3-27-15-18-7-23-10-13-8-36-6-24 9-29 21-19 35-14 38 7 28 22 5 28-5 18 9 14 8 16-12 12-2 16-12 19-16 15 4 28 24 32 46 14 24 25-36 8-107 1-55-9-38-11z"/>
+ <path fill="#192953" stroke="#819bfa" d="M886 91l17 13 8 30 15 27-15 6-5 22-16 23-25 8 22 12 9 26 19 24 35 15 27 21-36 12-99-1-39-8 17-13 51-14-15-30-24-32-24-36 8-18 19 4 7 15 15-3 12-11 7-20-10-14 7-21-4-22z"/>
+ <path fill="url(#hatch)" d="M901 88l11 20-3 30 17 24-14 7-11 36-18 14 11 35 22 32 56 25 10 14-59 5-71-4-37-7 46-28-18-33-25-33-13-31 15 3 14 19 29-3 16-19 12-34-10-17 9-22z"/>
+ <path fill="url(#etch)" d="M744 307l50-20 30-24 9-32 22 19 19 38-29 16-35 19-55-7zM802 108l17-23 30-15 36 6 22 15-16 5-9 24-25 12-21 12-18 17-13-17z"/>
+ <!-- Curl silhouettes, rim-lit and crosshatched. -->
+ <path fill="#334b9c" stroke="#b4c7ff" stroke-width="1.6" d="M799 143c-15-3-20-11-15-22-13-9-9-19 6-26-3-11 8-19 20-16 3-13 15-17 25-13 7-13 21-15 31-6 12-7 24-5 27 4 11-3 23 5 20 16 15 1 20 14 11 24 9 11 6 23-5 31l-10-13-3-16-14-11-15 7-17-2-17 10-6 14-18 1-1 18-15 11-7-11z"/>
+ <g fill="none" stroke="#b0c1ff" stroke-width="1.25" stroke-linecap="round">
+  <path d="M786 120q12 4 14-6t-10-12m3 29q13-6 15-19t-5-20m8 16q12-7 10-16t-10-9m18 17q13-6 12-18t-11-8m18 17q12-7 15-19m9 21q14-3 17-17m4 13q8-1 12-8m3 17q9 1 15-5m-9 17q9 3 16-4"/>
+  <path d="M846 151l12-9 14 4 9 8m7-9 10-3 14 5m-65 9 15 2 8-5m-35 17-10 6-3 14 12 15 10 1m-12-25-3 8 7 9m46-42 12 27-12 5m-5 8 16 2 11-4m-29 13 19 1m-33 16 16 9 12-2m-39 8 13 20 9 22m-80-5 24 8 25 4m-58-6 43 12 32 3m-81-7 51 16 34 3m-81-8 48 14 48 4m-39-29 27 6 34-8m-27-8 18 3 25 13"/>
+ </g>
+ <path d="M895 147h14m-5-3v6m-16 45h11m11 80 18 18h30l18 17m-41-29 16 10h29l14 15m-163-64 10 32-18 15" fill="none" stroke="#e0eaff" stroke-width="1.2"/>
+ <path d="M722 334h260m-247 8h233m-219 7h205" stroke="#667fdf" opacity=".66"/>
+</g>
+<g font-family="monospace" fill="#b7c5ff"><text x="57" y="82" font-size="15" letter-spacing="4">PROFILE / WORKBENCH</text><text x="57" y="324" font-size="15" letter-spacing="2.5">VIRTUAL LAB SUPPORT / DOCUMENT QA</text><text x="1001" y="357" font-size="11" letter-spacing="2">FIG. 01 / COBALT</text></g>
+<path d="M57 106h40m-40 146h510m-510 48h45" stroke="#7f96ff" stroke-width="1.3"/>
+<text x="52" y="202" fill="#e7eeff" font-family="Georgia,serif" font-size="83" letter-spacing="-3" font-weight="bold">GINTOKI504</text>
+<text x="55" y="276" fill="#8199ff" font-family="monospace" font-size="20" letter-spacing="5">HUMANARSONIST</text>
+</svg>
