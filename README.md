@@ -1,51 +1,39 @@
-![GINTOKI504: Projects, code, and field notes. Dark anime illustration of Ryo Yamada playing bass in a rehearsal studio.](./ryo-night-banner.png)
+![GINTOKI504 / HUMANARSONIST. An original cobalt engraving of a classical bust surrounded by circuit traces on a cosmic black background.](./cobalt-engraving.svg)
 
-<p align="center">
-  <a href="https://portfolio-classic-2026.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Gintoki504?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/btherock504-sys">Other GitHub</a>
-</p>
+[**Portfolio**](https://portfolio-classic-2026.vercel.app/) · [**Repositories**](https://github.com/Gintoki504?tab=repositories) · [**Other GitHub**](https://github.com/btherock504-sys)
 
-## About me
+---
 
-```js
-const profile = {
-  handle: "GINTOKI504",
-  background: "Computer Science",
-  focus: ["Web projects", "IT support", "Document QA"],
-  building: "Psalm Craft"
-};
-```
+## 01 / Workbench
 
-I troubleshoot browser-based lab issues in Zendesk and check converted documents against the source. Outside work, I build websites and tools for music rehearsals.
+I troubleshoot browser-based Skill Labs for ACI Learning in Zendesk. When a lab won’t load or a virtual machine gets stuck, I reproduce the problem, document what I found, and hand it off to Tier 2 when needed. I also compare converted documents with their source files to catch missing content, layout changes, and accessibility issues.
 
-## Featured projects
+Outside work, I build small web tools and an offline rehearsal system.
 
-| Project | What it does |
-| --- | --- |
-| **Psalm Craft** | Offline church rehearsal hub for sheet music, service lineups, and synchronized playback over a local network. |
-| [**Yogee Store**](https://yogee-store-demo.vercel.app/) | Interactive menu and basket demo. |
-| [**JAGfam**](https://jagfam-demo.vercel.app/) | Browsable catalog of instruments and accessories. |
-| [**John & Shirlyn**](https://john-and-shirlyn-demo.vercel.app/) | Wedding site with a demo RSVP flow that does not send or save responses. |
+## 02 / Selected builds
 
-## Tech stack
+### Psalm Craft
 
-![Tech stack: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./tech-stack-hd.svg)
+A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [Try the music-stand demo](https://psalm-craft-preview.vercel.app/).
 
-## Public code signal
+- [**Prism Image Studio**](https://prism-image-lab.vercel.app/) — browser-based image workspace.
+- [**Chào Vietnamese**](https://chao-vietnamese.vercel.app/) — a site for practicing beginner Vietnamese.
+- [**Pocket Toss**](https://gintoki504.github.io/pocket-toss/) — an offline yes-or-no coin flip.
+- [**Yogee Store**](https://yogee-store-demo.vercel.app/) — interactive menu and basket demo.
+- [**JAGfam**](https://jagfam-demo.vercel.app/) — browsable catalog of instruments and accessories.
+- [**John & Shirlyn**](https://john-and-shirlyn-demo.vercel.app/) — wedding site with a demo RSVP that doesn’t send or save responses.
 
-[![2026 public commit ridgelines. The observed snapshot shows two commits in June and five in December, with December highlighted in amber.](./pulsar-ridge-2026.png)](https://github.com/Gintoki504#user-activity-overview)
+## 03 / Tools
 
-[Live GitHub activity ↗](https://github.com/Gintoki504#user-activity-overview)
+![HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, and Zendesk](./tech-stack-hd.svg)
 
-## From my repositories
+## 04 / Repository index
 
-- [Roots of a Polynomial](https://github.com/Gintoki504/Roots-of-Polynomial-calculator)
-- [Matrix Calculator in Java](https://github.com/Gintoki504/Matrix-Calculator-BlueJ)
-- [PC Shutdown Timer](https://github.com/Gintoki504/pc-shutdown-timer)
+[Roots of a Polynomial](https://github.com/Gintoki504/Roots-of-Polynomial-calculator) · [Matrix Calculator in Java](https://github.com/Gintoki504/Matrix-Calculator-BlueJ) · [PC Shutdown Timer](https://github.com/Gintoki504/pc-shutdown-timer)
 
-<sub>Banner: original Ryo Yamada fan art inspired by <em>Bocchi the Rock!</em></sub>
+[View GitHub activity](https://github.com/Gintoki504#user-activity-overview)
 
+---
 
 ## AI Water Telemetry
 
