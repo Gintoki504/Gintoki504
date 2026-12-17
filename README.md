@@ -45,3 +45,12 @@ I troubleshoot browser-based lab issues in Zendesk and check converted documents
 - [PC Shutdown Timer](https://github.com/Gintoki504/pc-shutdown-timer)
 
 <sub>Banner: original Ryo Yamada fan art inspired by <em>Bocchi the Rock!</em></sub>
+
+
+## AI Water Telemetry
+
+![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](./water-stats.svg)
+
+[Google benchmark methodology](https://arxiv.org/abs/2508.15734) · [Manual token baseline](./tokens.json)
+
+The card divides the entered token count by an assumed 1,000 tokens per prompt, then applies Google’s May 2025 median for Gemini Apps text prompts (0.26 mL per prompt). This is a what-if scenario, not a measurement of my usage or a universal conversion. Update `tokens.json` to refresh the card; no usage data is collected automatically.
