@@ -49,7 +49,7 @@ I troubleshoot browser-based lab issues in Zendesk and check converted documents
 
 ## AI Water Telemetry
 
-![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](./water-stats.svg)
+![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](https://raw.githubusercontent.com/Gintoki504/Gintoki504/refs/heads/main/water-stats.svg)
 
 [Google benchmark methodology](https://arxiv.org/abs/2508.15734) · [Manual token baseline](./tokens.json)
 
