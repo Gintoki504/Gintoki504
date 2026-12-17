@@ -25,7 +25,7 @@ A church rehearsal hub that runs on a local network, without an internet connect
 
 ## 03 / Tools
 
-<img src="https://github.com/user-attachments/assets/3cb3be54-48b4-42d8-aa44-474f37da5170" width="560" height="120" alt="Tools: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, Zendesk, Claude, Google Antigravity, Codex, Gemini, ChatGPT, Hermes Agent, and Zapier" />
+<img src="./tech-stack-minimal.svg" width="560" height="120" alt="Tools: HTML, CSS, JavaScript, Python, Java, Git, GitHub, Vercel, Zendesk, Claude, Google Antigravity, Codex, Gemini, ChatGPT, Hermes Agent, and Zapier" />
 
 ## 04 / Repository index
 
