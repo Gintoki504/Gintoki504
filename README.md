@@ -14,7 +14,7 @@ Outside work, I build small web tools and an offline rehearsal system.
 
 ### Psalm Craft
 
-A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [GitHub repo](https://github.com/Gintoki504/psalm-craft) (private).
+A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [GitHub repo](https://github.com/Gintoki504/psalm-craft).
 
 - [**Prism Image Studio**](https://github.com/Gintoki504/prism-image-lab) (private) — browser-based image workspace.
 - [**Chào Vietnamese**](https://github.com/Gintoki504/chao-vietnamese) (private) — a site for practicing beginner Vietnamese.
