@@ -37,8 +37,6 @@ A church rehearsal hub that runs on a local network, without an internet connect
 
 ## AI Water Telemetry
 
-<img src="./water-telemetry-github.png" width="100" height="100" alt="Monochrome marble bust with water ripples">
-
 ![AI Water Telemetry: manually entered token baseline and an illustrative water scenario, not measured usage](https://raw.githubusercontent.com/Gintoki504/Gintoki504/refs/heads/main/water-stats.svg)
 
 **Tokens entered manually · Water estimate only · Public GitHub pushes refresh nightly**
