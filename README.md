@@ -16,6 +16,8 @@ Outside work, I build small web tools and an offline rehearsal system.
 
 A church rehearsal hub that runs on a local network, without an internet connection. It brings together sheet music, service lineups, and synchronized playback. [GitHub repo](https://github.com/Gintoki504/psalm-craft).
 
+- [**CodeBridge**](https://cbpad.vercel.app/) · Share code and text through short links, or keep related snippets together in shared folders.
+- [**Outline Presentor**](https://outline-presentor.vercel.app/) · Turn an outline into slides and export a PowerPoint deck.
 - [**Prism Image Studio**](https://github.com/Gintoki504/prism-image-lab) (private) — browser-based image workspace.
 - [**Chào Vietnamese**](https://github.com/Gintoki504/chao-vietnamese) (private) — a site for practicing beginner Vietnamese.
 - [**Pocket Toss**](https://github.com/Gintoki504/pocket-toss) — an offline yes-or-no coin flip.
