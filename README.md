@@ -53,3 +53,5 @@ A church rehearsal hub that runs on a local network, without an internet connect
 | **AI tokens · Manual** | Edit [tokens.json](./tokens.json) to refresh the card. Browser usage is not collected. |
 | **Water · What-if** | Entered tokens ÷ 1,000 assumed tokens per prompt × 0.26 mL per prompt. Benchmark: Gemini Apps median text prompt, May 2025. Not measured usage or a universal rate. |
 | **GitHub · Nightly** | Public pushes, not commits, over 28 Manila calendar days. Refreshes around midnight Manila time; excludes this repo and bots. |
+
+</details>
