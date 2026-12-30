@@ -24,6 +24,10 @@ A church rehearsal hub that runs on a local network, without an internet connect
 - [**Yogee Store**](https://github.com/Gintoki504/Yogee.ph) (private) — interactive menu and basket demo.
 - **JAGfam** — browsable catalog of instruments and accessories.
 - **John & Shirlyn** — wedding site with a demo RSVP that doesn’t send or save responses.
+- [**ACI VM Typer**](https://github.com/btherock504-sys/aci-vm-typer) · a lightweight Chrome extension for typing text and multiline content into authorized browser-based virtual machines. Latest release: [v0.6.9](https://github.com/btherock504-sys/aci-vm-typer/releases/tag/v0.6.9).
+- [**Second Memory**](https://github.com/btherock504-sys/second-memory) · a local-first, portable Windows desktop app for notes, a knowledge graph, canvas boards, tasks, and optional AI chat. Edition 12 adds Browser Companion.
+- [**Orbit**](https://orbit-career-dashboard.vercel.app/) · a single-page career dashboard for remote job openings, fed by the AI Job Search tracker.
+- **Absolute AI Core** (private) — a Rust-first producer/reviewer prototype with one producer, two independent reviewers, and a bounded correction cycle.
 
 ## 03 / Tools
 
@@ -34,6 +38,12 @@ A church rehearsal hub that runs on a local network, without an internet connect
 [Roots of a Polynomial](https://github.com/Gintoki504/Roots-of-Polynomial-calculator) · [Matrix Calculator in Java](https://github.com/Gintoki504/Matrix-Calculator-BlueJ) · [PC Shutdown Timer](https://github.com/Gintoki504/pc-shutdown-timer)
 
 [View GitHub activity](https://github.com/Gintoki504#user-activity-overview)
+
+## 05 / Signal
+
+Public GitHub as of December 30, 2026 · **10 public repositories** · **63 public commits** · **4 merged pull requests** · **10 stars**
+
+**Achievements:** Pull Shark · Quickdraw · YOLO · Pair Extraordinaire
 
 ---
 
